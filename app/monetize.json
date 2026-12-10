@@ -1,0 +1,69 @@
+{
+  "_help": "Edit this file on GitHub (app/monetize.json). Leave a value empty to keep that feature off. See MONETIZE.md.",
+  "ads": {
+    "provider": "house",
+    "client": "",
+    "rewarded": true,
+    "interstitial": true,
+    "graceMin": 10,
+    "gapMin": 7,
+    "runsBetween": 2,
+    "rewardCredits": 300,
+    "rewardCooldownSec": 120,
+    "dailyCap": 10
+  },
+  "passes": {
+    "noads": {
+      "url": ""
+    },
+    "xp2": {
+      "url": ""
+    },
+    "coin2": {
+      "url": ""
+    },
+    "skills": {
+      "url": ""
+    },
+    "supporter": {
+      "url": ""
+    },
+    "founder": {
+      "url": ""
+    }
+  },
+  "tip": {
+    "url": "",
+    "upi": ""
+  },
+  "codeHashes": {},
+  "packs": {
+    "credits1": {
+      "url": ""
+    },
+    "credits2": {
+      "url": ""
+    },
+    "credits3": {
+      "url": ""
+    },
+    "credits4": {
+      "url": ""
+    },
+    "gems1": {
+      "url": ""
+    },
+    "gems2": {
+      "url": ""
+    },
+    "gems3": {
+      "url": ""
+    },
+    "gems4": {
+      "url": ""
+    }
+  },
+  "itch": {
+    "url": ""
+  }
+}

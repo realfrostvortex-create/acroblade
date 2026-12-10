@@ -21,3 +21,7 @@ Rajdhani, Barlow and Barlow Condensed, loaded from Google Fonts. SIL Open Font L
 
 ## Sword animation
 Sword motion data adapted from "Free Sword Animation" by EEJANAI,TEAM, obtained from the Unity Asset Store and used under the standard Unity Asset Store EULA. The original asset files are not distributed.
+
+## Fonts on this website (self-hosted, subset)
+- Inter and Inter Display, Copyright The Inter Project Authors, SIL Open Font License 1.1.
+- Caladea, Copyright Huerta Tipográfica, SIL Open Font License 1.1.

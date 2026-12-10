@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'; script-src 'self' 'unsafe-inline'; connect-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:">
+<meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Support Acroblade | Keep it free</title><meta name="description" content="Acroblade is free. If you enjoy it, here is how to support new chapters, weapons and modes.">
+<link rel="icon" href="favicon.png"><link rel="canonical" href="https://acroblade.com/support-us.html">
+<style>body{margin:0;background:#07101c;color:#e8f1fb;font:16px/1.65 system-ui,Segoe UI,Roboto,sans-serif}main{max-width:820px;margin:0 auto;padding:36px 20px}h1{letter-spacing:.04em}a{color:#9fe8ff}.card{background:#0e1a2c;border:1px solid #22344f;border-radius:10px;padding:16px 18px;margin:14px 0}.card b{font-size:18px}.btn{display:inline-block;margin-top:8px;padding:11px 20px;background:#ff8a3d;color:#160b02;font-weight:800;text-decoration:none;border-radius:4px;cursor:pointer;border:0;font-size:15px}.m{opacity:.65;font-size:13px}</style></head><body><main>
+<p><a href="./">&larr; Acroblade</a> · <a href="howto.html">How to play</a> · <a href="changelog.html">Changelog</a> · <a href="support.html">Help</a></p>
+<h1>Support Acroblade</h1>
+<p>Acroblade is free, with no account and no forced ads. One person makes it. If you enjoy it, any of these helps pay for new chapters, weapons and modes.</p>
+<div id="opts"></div>
+<div class="card"><b>Free ways to help</b><p>Share it with a friend, star the project on GitHub, or tell us what to fix.</p><a class="btn" href="https://github.com/realfrostvortex-create/acroblade">STAR ON GITHUB</a> <a class="btn" href="https://github.com/realfrostvortex-create/acroblade/issues/new">REPORT A BUG</a></div>
+<p class="m">Payments are handled by the services linked above. Nothing is charged here. <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+<script>
+fetch('app/monetize.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(m){
+ var o=document.getElementById('opts'),h='',I=m.itch||{},T=m.tip||{};
+ function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+ function safe(u){return /^https:\/\//.test(u)?esc(u):''}
+ if(safe(I.url||''))h+='<div class="card"><b>Pay what you want on itch.io</b><p>Name your own price. It goes straight to the developer.</p><a class="btn" href="'+safe(I.url)+'" rel="noopener">OPEN ITCH.IO</a></div>';
+ if(safe(T.url||''))h+='<div class="card"><b>Leave a tip</b><p>A one-off thank you of any size.</p><a class="btn" href="'+safe(T.url)+'" rel="noopener">LEAVE A TIP</a></div>';
+ if(T.upi)h+='<div class="card"><b>UPI (India)</b><p>Send any amount to <code>'+esc(T.upi)+'</code></p><button class="btn" id="cu">COPY UPI ID</button></div>';
+ var ps=m.passes||{},pk=[];for(var k in ps)if(safe(ps[k].url||''))pk.push(safe(ps[k].url));
+ if(!h)h='<div class="card"><b>Support options are opening soon</b><p>Check back here, or use the free ways below.</p></div>';
+ o.innerHTML=h;var c=document.getElementById('cu');if(c)c.onclick=function(){try{navigator.clipboard.writeText(T.upi);c.textContent='Copied'}catch(e){}};
+}).catch(function(){});
+</script></main></body></html>

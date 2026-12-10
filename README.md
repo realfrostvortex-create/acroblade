@@ -36,3 +36,6 @@ Keywords: Acroblade, grapple game, grappling hook game, sword game, parkour acti
 ## Legal
 
 [Privacy](https://acroblade.com/privacy.html) · [Terms](https://acroblade.com/terms.html) · [Third-party notices](THIRD-PARTY-NOTICES.md) · Copyright (c) 2026 the Acroblade developer. All rights reserved; see LICENSE.txt.
+
+## Monetization
+See MONETIZE.md. Config lives in app/monetize.json.
