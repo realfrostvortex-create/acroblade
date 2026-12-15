@@ -13,5 +13,5 @@ addEventListener('appinstalled',function(){document.getElementById('m').textCont
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(function(){});
 fetch('app/monetize.json').then(function(r){return r.json()}).then(function(m){var I=(m.itch||{}).url,T=(m.tip||{});if(I||T.url||T.upi)document.getElementById('sp').style.display='block'}).catch(function(){});
 var mob=/Android|iPhone|iPad|iPod/.test(navigator.userAgent);
-if(mob){location.replace('/?install=1')}else{setTimeout(function(){document.getElementById('g').click()},500);setTimeout(function(){document.getElementById('fb').style.display='block'},3500)}
+if(mob){location.replace('/?install=1')}else if(/Macintosh|Mac OS X/.test(navigator.userAgent)){location.replace('/?dl')}else{setTimeout(function(){document.getElementById('g').click()},500);setTimeout(function(){document.getElementById('fb').style.display='block'},3500)}
 </script></body></html>
